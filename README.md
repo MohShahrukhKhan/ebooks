@@ -7,7 +7,4 @@ Collection of technical ebooks and guides.
 | Ebook | Description |
 |-------|-------------|
 | [AutoApply](./autoapply-ebook/) | Build a complete job application automation platform from scratch — Python, Flask, Playwright, AI |
-
-## Coming Soon
-
-More ebooks in progress.
+| [Open Generative AI](./open-generative-ai/) | Build a complete AI media generation studio from scratch — Next.js, React, 200+ AI models |
